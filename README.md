@@ -7,13 +7,13 @@ imbalance, and distribution shift under fixed model configurations.
 
 ## Project status
 
-**Initial source-code release. Experiments B–D are unfinished.** Their code is
+**Initial source-code release. Experiments C & D are unfinished.** Their code is
 included for development and transparency, not as a completed research result.
 
 | Experiment | Question | Status in this release |
 |---|---|---|
 | [A](experiment%20A/README.md) | Performance as training data become scarce | Implementation and recorded validation available; this release does not certify completion of the current full benchmark. |
-| [B](experiment%20B/README.md) | Robustness to missing predictor values | **Unfinished — work in progress.** Full evaluation, verification, and interpretation remain pending. |
+| [B](experiment%20B/README.md) | Robustness to missing predictor values | Implementation and recorded validation available; this release does not certify completion of the current full benchmark. |
 | [C](experiment%20C/README.md) | Robustness to class imbalance | **Unfinished — work in progress.** Full evaluation, verification, and interpretation remain pending. |
 | [D](experiment%20D/README.md) | Performance under distribution shift | **Unfinished — work in progress.** Full evaluation, verification, and interpretation remain pending. |
 
@@ -45,7 +45,7 @@ sets and evaluation populations. See each experiment's protocol for details.
 ```text
 data/                 Local CSV inputs; setup instructions are versioned
 experiment A/         Shared baseline, data adapters, tests, and verification
-experiment B/         Missingness experiments (unfinished)
+experiment B/         Missingness experiments
 experiment C/         Class-imbalance experiments (unfinished)
 experiment D/         Distribution-shift experiments (unfinished)
 requirements.txt      Top-level dependency constraints
